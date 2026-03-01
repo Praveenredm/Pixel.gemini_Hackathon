@@ -1,6 +1,6 @@
 # 🏥 CareNav AI – Cloud-Based Healthcare Assistant
 
-🌍 **AI Ignite Hackathon 2026 Project**  
+ 
 👨‍💻 Built by: **Praveen**  
 📍 Region: India  
 ⚡ Full-stack cloud-based healthcare assistant with AI + multilingual support
@@ -84,7 +84,7 @@
 - 📝 **CloudWatch** (logging & monitoring)
 
 ### AI & External Services
-- 🤖 **Groq API** (Llama 3.1 70B for GenAI)
+- 🤖 **Gemini API** 
 - 🗺️ **OpenStreetMap** (hospital navigation)
 
 ---
